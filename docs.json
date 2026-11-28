@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.CacByChannel",
+  "description": ".NET library and command line tool: customer acquisition cost by channel from spend and new customers, with share of spend, share of customers and blended CAC.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
